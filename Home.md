@@ -1,4 +1,6 @@
-Welcome to **user guide** for Instant Website. See the menu for what is available.
+## User guide
+
+See the menu for what is available.
 
 ---
 
