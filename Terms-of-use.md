@@ -7,7 +7,9 @@ Use of this service is for personal, non-commercial use.
 
 You may choose to create a likeness to a real person or business or a create a made-up one. Please be respectful (avoid offensive language) and adhere to copyright limitations when using images. 
 
-Do not try to impersonate a real person or business. You may create a page around yourself or your business which you can freely modify and share and even take screenshots of.
+Do not try to impersonate a real person or business to share with and mislead someone. 
+
+You may create a page around yourself or your business which you can freely modify and share and even take screenshots of.
 
 This project is open-sourced under MIT - if you use some or all of this repo or the generated content in your projects, you are required to give a visible credit and link back to the original repo and not pass it off as your own. e.g. Created using [MichaelCurrin/instant-website](https://github.com/MichaelCurrin/instant-website).
 
