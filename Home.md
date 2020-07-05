@@ -1,7 +1,6 @@
-Welcome to the Instant Website use guide. See the menu for what is available.
+Welcome to **user guide** for Instant Website. See the menu for what is available.
 
-
-## Documentation
+---
 
 Note: If you are a _developer_ interested in how this project works or how to get it setup locally, see the docs site:
 
