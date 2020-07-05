@@ -12,4 +12,4 @@ The idea of Instant Website is that it is fleeting - create it and change it and
 
 - TBC
 
-_Edit this Wiki and add your creation!_
+_Edit this Wiki and add your creation! Please keep the content clean (not rude) and high quality (it doesn't have to be brilliant, it just has to look presentable like you would want to show your friends)_
