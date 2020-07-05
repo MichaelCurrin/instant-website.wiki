@@ -1,1 +1,1 @@
-https://instant-website.netlify.app/
+Go to web app: https://instant-website.netlify.app/
