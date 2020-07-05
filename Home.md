@@ -1,4 +1,4 @@
-## User guide
+Welcome to the **User guide** Wiki for Instant Website.
 
 See the menu for what is available.
 
